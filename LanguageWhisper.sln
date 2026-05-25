@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanguageWhisper.API", "LanguageWhisper.API\LanguageWhisper.API.csproj", "{0B3D7305-73C0-4B34-B03E-7AAFD29EC560}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanguageWhisper.Application", "LanguageWhisper.Application\LanguageWhisper.Application.csproj", "{99E1D147-68A3-441F-81C0-0AD0FA45081E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanguageWhisper.Domain", "LanguageWhisper.Domain\LanguageWhisper.Domain.csproj", "{7547E431-01C9-4203-80E6-356F0371B6F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LanguageWhisper.Infrastructure", "LanguageWhisper.Infrastructure\LanguageWhisper.Infrastructure.csproj", "{900956FF-906D-4DC7-ABE1-241B14ECBCA7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0B3D7305-73C0-4B34-B03E-7AAFD29EC560}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B3D7305-73C0-4B34-B03E-7AAFD29EC560}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B3D7305-73C0-4B34-B03E-7AAFD29EC560}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B3D7305-73C0-4B34-B03E-7AAFD29EC560}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99E1D147-68A3-441F-81C0-0AD0FA45081E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99E1D147-68A3-441F-81C0-0AD0FA45081E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99E1D147-68A3-441F-81C0-0AD0FA45081E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99E1D147-68A3-441F-81C0-0AD0FA45081E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7547E431-01C9-4203-80E6-356F0371B6F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7547E431-01C9-4203-80E6-356F0371B6F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7547E431-01C9-4203-80E6-356F0371B6F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7547E431-01C9-4203-80E6-356F0371B6F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{900956FF-906D-4DC7-ABE1-241B14ECBCA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{900956FF-906D-4DC7-ABE1-241B14ECBCA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{900956FF-906D-4DC7-ABE1-241B14ECBCA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{900956FF-906D-4DC7-ABE1-241B14ECBCA7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

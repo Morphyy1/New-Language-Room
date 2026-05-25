@@ -1,0 +1,3051 @@
+{
+  "Version": 1,
+  "Hash": "9LovlRp41Yf/MX0RMT/bQDxKitYCyA1ycU+MNr1RGdA=",
+  "Source": "LanguageWhisper.API",
+  "BasePath": "_content/LanguageWhisper.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LanguageWhisper.API\\wwwroot",
+      "Source": "LanguageWhisper.API",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\2x72nm4tv8-1cqq8wdpus.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Student/Main#[.{fingerprint=1cqq8wdpus}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "keh9ri6gal",
+      "Integrity": "XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\4gyrgt3lej-ow2px2g1zr.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "js/Student/script#[.{fingerprint=ow2px2g1zr}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tq1bgcb3yc",
+      "Integrity": "a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9k16jxuhtd-20em00w03g.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/SetTasks#[.{fingerprint=20em00w03g}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ott0clyrkp",
+      "Integrity": "BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9uplxg4ydd-04d5lkpr47.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Student/Header#[.{fingerprint=04d5lkpr47}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "9iz93s8mbe",
+      "Integrity": "Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\edqb70g407-5593aiavdn.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Classes#[.{fingerprint=5593aiavdn}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "pyzynf9iid",
+      "Integrity": "b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\gmxaysoycb-ccchta89a9.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Main#[.{fingerprint=ccchta89a9}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "zxtyj4pmpr",
+      "Integrity": "6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\o1hvazao4p-jcxdf7oe5s.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "js/Teacher/script#[.{fingerprint=jcxdf7oe5s}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "1q8afl4xa7",
+      "Integrity": "V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\q3dvhnkpus-9eag90001m.gz",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Header#[.{fingerprint=9eag90001m}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "mm6bb1euwq",
+      "Integrity": "TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Student/Header#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "04d5lkpr47",
+      "Integrity": "oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Student\\Header.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Student/Main#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1cqq8wdpus",
+      "Integrity": "0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Student\\Main.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Classes#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5593aiavdn",
+      "Integrity": "CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Teacher\\Classes.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Header#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9eag90001m",
+      "Integrity": "X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Teacher\\Header.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/Main#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ccchta89a9",
+      "Integrity": "vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Teacher\\Main.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "css/Teacher/SetTasks#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "20em00w03g",
+      "Integrity": "ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\Teacher\\SetTasks.css"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\AddClass.png",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "img/AddClass#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "72l2nn38o2",
+      "Integrity": "HzqDK7I69ptY7jWtStbEwFigTYnPw/wxRoo7Wpnzjek=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\AddClass.png"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\back.png",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "img/back#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ahiag8jcz3",
+      "Integrity": "DtyOKTkB3v8GEzos25d+oYaM78NSLjXts3P6HBaw1N8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\back.png"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\Face.png",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "img/Face#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "s75tw0ro1o",
+      "Integrity": "qI/WwpxDj+cXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\Face.png"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "js/Student/script#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ow2px2g1zr",
+      "Integrity": "+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\Student\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js",
+      "SourceId": "LanguageWhisper.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\",
+      "BasePath": "_content/LanguageWhisper.API",
+      "RelativePath": "js/Teacher/script#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jcxdf7oe5s",
+      "Integrity": "7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\Teacher\\script.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/Student/Header.04d5lkpr47.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9uplxg4ydd-04d5lkpr47.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002610966057"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "382"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "04d5lkpr47"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Header.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Header.04d5lkpr47.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "961"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "04d5lkpr47"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Header.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Header.04d5lkpr47.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9uplxg4ydd-04d5lkpr47.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "04d5lkpr47"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Header.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Header.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9uplxg4ydd-04d5lkpr47.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002610966057"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "382"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Header.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "961"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oCYsz+OAyQRcFd8gPT4aF/tykQfyf9FRBI2a6mjSFPU="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Header.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9uplxg4ydd-04d5lkpr47.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "382"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 08:50:52 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ae8iy03lWTo8o3b+Qi1rpuNq2XKnWvl8rZlVFiuz99M="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.1cqq8wdpus.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\2x72nm4tv8-1cqq8wdpus.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000608272506"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1643"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1cqq8wdpus"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Main.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.1cqq8wdpus.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1cqq8wdpus"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Main.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.1cqq8wdpus.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\2x72nm4tv8-1cqq8wdpus.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1643"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1cqq8wdpus"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Student/Main.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\2x72nm4tv8-1cqq8wdpus.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000608272506"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1643"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6600"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA="
+        }
+      ]
+    },
+    {
+      "Route": "css/Student/Main.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\2x72nm4tv8-1cqq8wdpus.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1643"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XKMWOmKe97skaY37YVqBRW1Ea5FDHkGGAm2y3QXW54Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.5593aiavdn.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\edqb70g407-5593aiavdn.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000452693526"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2208"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5593aiavdn"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Classes.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.5593aiavdn.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5593aiavdn"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Classes.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.5593aiavdn.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\edqb70g407-5593aiavdn.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5593aiavdn"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Classes.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\edqb70g407-5593aiavdn.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000452693526"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2208"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Classes.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\edqb70g407-5593aiavdn.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2208"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.9eag90001m.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\q3dvhnkpus-9eag90001m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001317523057"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "758"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9eag90001m"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Header.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.9eag90001m.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3087"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9eag90001m"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Header.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.9eag90001m.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\q3dvhnkpus-9eag90001m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "758"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9eag90001m"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Header.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\q3dvhnkpus-9eag90001m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001317523057"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "758"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3087"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-X77Uy0neD56xYG41k+ylxGQUqf5OVrVHCJuy+11nJZM="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Header.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\q3dvhnkpus-9eag90001m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "758"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:06:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TuUS1BYZ7rUDP5ee+f0jjkOZLlZkopC3w0e+dUuXGSo="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.ccchta89a9.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\gmxaysoycb-ccchta89a9.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000420875421"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2375"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ccchta89a9"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Main.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.ccchta89a9.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ccchta89a9"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Main.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.ccchta89a9.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\gmxaysoycb-ccchta89a9.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2375"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ccchta89a9"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/Main.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\gmxaysoycb-ccchta89a9.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000420875421"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2375"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9373"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vL3EVuZ93roGqwS7fLhK9p8nFNnaL3eIW5alqnJzQpQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/Main.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\gmxaysoycb-ccchta89a9.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2375"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-6aCu/tbNTfzRv+fLNspc/L3wqtpW5iCmtEjGs0EXnR4="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.20em00w03g.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9k16jxuhtd-20em00w03g.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000689179876"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1450"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "20em00w03g"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/SetTasks.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.20em00w03g.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "20em00w03g"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/SetTasks.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.20em00w03g.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9k16jxuhtd-20em00w03g.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1450"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "20em00w03g"
+        },
+        {
+          "Name": "label",
+          "Value": "css/Teacher/SetTasks.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9k16jxuhtd-20em00w03g.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000689179876"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1450"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.css",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4167"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ng+bdjxmUnSKB3l0oMlwMz84OHsxPRF9g1rE6Hq3LXk="
+        }
+      ]
+    },
+    {
+      "Route": "css/Teacher/SetTasks.css.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\9k16jxuhtd-20em00w03g.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1450"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:19:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BIlD2XzHXeWecbrvxykawyZi31UqkJxREE6roU8glwQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/AddClass.72l2nn38o2.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\AddClass.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "466"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HzqDK7I69ptY7jWtStbEwFigTYnPw/wxRoo7Wpnzjek=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:15:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "72l2nn38o2"
+        },
+        {
+          "Name": "label",
+          "Value": "img/AddClass.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-HzqDK7I69ptY7jWtStbEwFigTYnPw/wxRoo7Wpnzjek="
+        }
+      ]
+    },
+    {
+      "Route": "img/AddClass.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\AddClass.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "466"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"HzqDK7I69ptY7jWtStbEwFigTYnPw/wxRoo7Wpnzjek=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:15:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-HzqDK7I69ptY7jWtStbEwFigTYnPw/wxRoo7Wpnzjek="
+        }
+      ]
+    },
+    {
+      "Route": "img/back.ahiag8jcz3.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\back.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DtyOKTkB3v8GEzos25d+oYaM78NSLjXts3P6HBaw1N8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ahiag8jcz3"
+        },
+        {
+          "Name": "label",
+          "Value": "img/back.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DtyOKTkB3v8GEzos25d+oYaM78NSLjXts3P6HBaw1N8="
+        }
+      ]
+    },
+    {
+      "Route": "img/back.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\back.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "226"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DtyOKTkB3v8GEzos25d+oYaM78NSLjXts3P6HBaw1N8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DtyOKTkB3v8GEzos25d+oYaM78NSLjXts3P6HBaw1N8="
+        }
+      ]
+    },
+    {
+      "Route": "img/Face.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\Face.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qI/WwpxDj+cXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qI/WwpxDj+cXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ="
+        }
+      ]
+    },
+    {
+      "Route": "img/Face.s75tw0ro1o.png",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\Face.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qI/WwpxDj+cXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:01:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s75tw0ro1o"
+        },
+        {
+          "Name": "label",
+          "Value": "img/Face.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qI/WwpxDj+cXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\4gyrgt3lej-ow2px2g1zr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002564102564"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "389"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1150"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.js.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\4gyrgt3lej-ow2px2g1zr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.ow2px2g1zr.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\4gyrgt3lej-ow2px2g1zr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002564102564"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "389"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ow2px2g1zr"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Student/script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.ow2px2g1zr.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1150"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ow2px2g1zr"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Student/script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+        }
+      ]
+    },
+    {
+      "Route": "js/Student/script.ow2px2g1zr.js.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\4gyrgt3lej-ow2px2g1zr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ow2px2g1zr"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Student/script.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.jcxdf7oe5s.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\o1hvazao4p-jcxdf7oe5s.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000497265042"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2010"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jcxdf7oe5s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.jcxdf7oe5s.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7904"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jcxdf7oe5s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.jcxdf7oe5s.js.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\o1hvazao4p-jcxdf7oe5s.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jcxdf7oe5s"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\o1hvazao4p-jcxdf7oe5s.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000497265042"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2010"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.js",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7904"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.js.gz",
+      "AssetFile": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\obj\\Debug\\net9.0\\compressed\\o1hvazao4p-jcxdf7oe5s.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2010"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4="
+        }
+      ]
+    }
+  ]
+}

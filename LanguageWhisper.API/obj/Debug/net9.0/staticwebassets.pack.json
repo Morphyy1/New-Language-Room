@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Header.css",
+      "PackagePath": "staticwebassets\\css\\Student\\Header.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Student\\Main.css",
+      "PackagePath": "staticwebassets\\css\\Student\\Main.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Classes.css",
+      "PackagePath": "staticwebassets\\css\\Teacher\\Classes.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Header.css",
+      "PackagePath": "staticwebassets\\css\\Teacher\\Header.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\Main.css",
+      "PackagePath": "staticwebassets\\css\\Teacher\\Main.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\css\\Teacher\\SetTasks.css",
+      "PackagePath": "staticwebassets\\css\\Teacher\\SetTasks.css"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\AddClass.png",
+      "PackagePath": "staticwebassets\\img\\AddClass.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\Face.png",
+      "PackagePath": "staticwebassets\\img\\Face.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\img\\back.png",
+      "PackagePath": "staticwebassets\\img\\back.png"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Student\\script.js",
+      "PackagePath": "staticwebassets\\js\\Student\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\js\\Teacher\\script.js",
+      "PackagePath": "staticwebassets\\js\\Teacher\\script.js"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.LanguageWhisper.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.LanguageWhisper.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.LanguageWhisper.API.props",
+      "PackagePath": "build\\LanguageWhisper.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.LanguageWhisper.API.props",
+      "PackagePath": "buildMultiTargeting\\LanguageWhisper.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.LanguageWhisper.API.props",
+      "PackagePath": "buildTransitive\\LanguageWhisper.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
