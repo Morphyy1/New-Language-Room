@@ -1,0 +1,16 @@
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\bin\Debug\net9.0\LanguageWhisper.Application.deps.json
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\bin\Debug\net9.0\LanguageWhisper.Application.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\bin\Debug\net9.0\LanguageWhisper.Application.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\bin\Debug\net9.0\LanguageWhisper.Domain.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\bin\Debug\net9.0\LanguageWhisper.Domain.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.sourcelink.json
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\Language.CBF405EF.Up2Date
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\refint\LanguageWhisper.Application.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\LanguageWhisper.Application.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.Application\obj\Debug\net9.0\ref\LanguageWhisper.Application.dll

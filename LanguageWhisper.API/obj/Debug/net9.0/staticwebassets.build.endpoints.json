@@ -599,13 +599,13 @@
       ]
     },
     {
-      "Route": "css/Teacher/Classes.5593aiavdn.css",
+      "Route": "css/Teacher/Classes.9snzwm0x0g.css",
       "AssetFile": "css/Teacher/Classes.css.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000452693526"
+          "Quality": "0.000441696113"
         }
       ],
       "ResponseHeaders": [
@@ -623,7 +623,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2208"
+          "Value": "2263"
         },
         {
           "Name": "Content-Type",
@@ -631,15 +631,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+          "Value": "\"nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+          "Value": "W/\"KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         },
         {
           "Name": "Vary",
@@ -649,11 +649,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5593aiavdn"
+          "Value": "9snzwm0x0g"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+          "Value": "sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="
         },
         {
           "Name": "label",
@@ -662,7 +662,7 @@
       ]
     },
     {
-      "Route": "css/Teacher/Classes.5593aiavdn.css",
+      "Route": "css/Teacher/Classes.9snzwm0x0g.css",
       "AssetFile": "css/Teacher/Classes.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -676,7 +676,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "8389"
+          "Value": "8815"
         },
         {
           "Name": "Content-Type",
@@ -684,21 +684,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+          "Value": "\"KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5593aiavdn"
+          "Value": "9snzwm0x0g"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+          "Value": "sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="
         },
         {
           "Name": "label",
@@ -707,7 +707,7 @@
       ]
     },
     {
-      "Route": "css/Teacher/Classes.5593aiavdn.css.gz",
+      "Route": "css/Teacher/Classes.9snzwm0x0g.css.gz",
       "AssetFile": "css/Teacher/Classes.css.gz",
       "Selectors": [],
       "ResponseHeaders": [
@@ -725,7 +725,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2208"
+          "Value": "2263"
         },
         {
           "Name": "Content-Type",
@@ -733,11 +733,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+          "Value": "\"nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         },
         {
           "Name": "Vary",
@@ -747,11 +747,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "5593aiavdn"
+          "Value": "9snzwm0x0g"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o="
+          "Value": "sha256-nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw="
         },
         {
           "Name": "label",
@@ -766,7 +766,7 @@
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000452693526"
+          "Quality": "0.000441696113"
         }
       ],
       "ResponseHeaders": [
@@ -784,7 +784,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2208"
+          "Value": "2263"
         },
         {
           "Name": "Content-Type",
@@ -792,15 +792,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+          "Value": "\"nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+          "Value": "W/\"KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         },
         {
           "Name": "Vary",
@@ -810,7 +810,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+          "Value": "sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="
         }
       ]
     },
@@ -829,7 +829,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "8389"
+          "Value": "8815"
         },
         {
           "Name": "Content-Type",
@@ -837,17 +837,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\""
+          "Value": "\"KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="
+          "Value": "sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="
         }
       ]
     },
@@ -870,7 +870,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2208"
+          "Value": "2263"
         },
         {
           "Name": "Content-Type",
@@ -878,11 +878,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o=\""
+          "Value": "\"nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:13:25 GMT"
+          "Value": "Mon, 25 May 2026 23:06:11 GMT"
         },
         {
           "Name": "Vary",
@@ -892,7 +892,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-b/LbAPdACeyW7sUTMh+HC7u6b6rwiUuDq3eBxFnyY8o="
+          "Value": "sha256-nx0SDgQvglFA88JJz9CnMJSiy7pUCafU3GpPkMS5Ofw="
         }
       ]
     },
@@ -2043,7 +2043,7 @@
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.002564102564"
+          "Quality": "0.001285347044"
         }
       ],
       "ResponseHeaders": [
@@ -2061,7 +2061,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "389"
+          "Value": "777"
         },
         {
           "Name": "Content-Type",
@@ -2069,15 +2069,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+          "Value": "\"0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+          "Value": "W/\"ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         },
         {
           "Name": "Vary",
@@ -2087,7 +2087,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+          "Value": "sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="
         }
       ]
     },
@@ -2106,7 +2106,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1150"
+          "Value": "2529"
         },
         {
           "Name": "Content-Type",
@@ -2114,17 +2114,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+          "Value": "\"ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+          "Value": "sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="
         }
       ]
     },
@@ -2147,7 +2147,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "389"
+          "Value": "777"
         },
         {
           "Name": "Content-Type",
@@ -2155,11 +2155,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+          "Value": "\"0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         },
         {
           "Name": "Vary",
@@ -2169,18 +2169,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw="
+          "Value": "sha256-0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI="
         }
       ]
     },
     {
-      "Route": "js/Student/script.ow2px2g1zr.js",
+      "Route": "js/Student/script.v6aclbz83k.js",
       "AssetFile": "js/Student/script.js.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.002564102564"
+          "Quality": "0.001285347044"
         }
       ],
       "ResponseHeaders": [
@@ -2198,7 +2198,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "389"
+          "Value": "777"
         },
         {
           "Name": "Content-Type",
@@ -2206,15 +2206,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+          "Value": "\"0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+          "Value": "W/\"ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         },
         {
           "Name": "Vary",
@@ -2224,11 +2224,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ow2px2g1zr"
+          "Value": "v6aclbz83k"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+          "Value": "sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="
         },
         {
           "Name": "label",
@@ -2237,7 +2237,7 @@
       ]
     },
     {
-      "Route": "js/Student/script.ow2px2g1zr.js",
+      "Route": "js/Student/script.v6aclbz83k.js",
       "AssetFile": "js/Student/script.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2251,7 +2251,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "1150"
+          "Value": "2529"
         },
         {
           "Name": "Content-Type",
@@ -2259,21 +2259,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=\""
+          "Value": "\"ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ow2px2g1zr"
+          "Value": "v6aclbz83k"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0="
+          "Value": "sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="
         },
         {
           "Name": "label",
@@ -2282,7 +2282,7 @@
       ]
     },
     {
-      "Route": "js/Student/script.ow2px2g1zr.js.gz",
+      "Route": "js/Student/script.v6aclbz83k.js.gz",
       "AssetFile": "js/Student/script.js.gz",
       "Selectors": [],
       "ResponseHeaders": [
@@ -2300,7 +2300,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "389"
+          "Value": "777"
         },
         {
           "Name": "Content-Type",
@@ -2308,11 +2308,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw=\""
+          "Value": "\"0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:03:59 GMT"
+          "Value": "Mon, 25 May 2026 23:22:25 GMT"
         },
         {
           "Name": "Vary",
@@ -2322,11 +2322,11 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "ow2px2g1zr"
+          "Value": "v6aclbz83k"
         },
         {
           "Name": "integrity",
-          "Value": "sha256-a/IrN4PaUeGUuDCQpxaw+gBK7bq8wnRR6C4p8do7Dlw="
+          "Value": "sha256-0+G0IOOzsXkLLJuKrsne9T9aXt0a9JSVwl4n1mrBSdI="
         },
         {
           "Name": "label",
@@ -2335,174 +2335,13 @@
       ]
     },
     {
-      "Route": "js/Teacher/script.jcxdf7oe5s.js",
-      "AssetFile": "js/Teacher/script.js.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000497265042"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2010"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "jcxdf7oe5s"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
-        },
-        {
-          "Name": "label",
-          "Value": "js/Teacher/script.js"
-        }
-      ]
-    },
-    {
-      "Route": "js/Teacher/script.jcxdf7oe5s.js",
-      "AssetFile": "js/Teacher/script.js",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "7904"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "jcxdf7oe5s"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
-        },
-        {
-          "Name": "label",
-          "Value": "js/Teacher/script.js"
-        }
-      ]
-    },
-    {
-      "Route": "js/Teacher/script.jcxdf7oe5s.js.gz",
-      "AssetFile": "js/Teacher/script.js.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2010"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "jcxdf7oe5s"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4="
-        },
-        {
-          "Name": "label",
-          "Value": "js/Teacher/script.js.gz"
-        }
-      ]
-    },
-    {
       "Route": "js/Teacher/script.js",
       "AssetFile": "js/Teacher/script.js.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000497265042"
+          "Quality": "0.000329380764"
         }
       ],
       "ResponseHeaders": [
@@ -2520,7 +2359,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2010"
+          "Value": "3035"
         },
         {
           "Name": "Content-Type",
@@ -2528,15 +2367,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+          "Value": "\"62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+          "Value": "W/\"M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
         },
         {
           "Name": "Vary",
@@ -2546,7 +2385,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+          "Value": "sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="
         }
       ]
     },
@@ -2565,7 +2404,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "7904"
+          "Value": "14491"
         },
         {
           "Name": "Content-Type",
@@ -2573,17 +2412,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=\""
+          "Value": "\"M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ="
+          "Value": "sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="
         }
       ]
     },
@@ -2606,7 +2445,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2010"
+          "Value": "3035"
         },
         {
           "Name": "Content-Type",
@@ -2614,11 +2453,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4=\""
+          "Value": "\"62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Mon, 25 May 2026 09:07:17 GMT"
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
         },
         {
           "Name": "Vary",
@@ -2628,7 +2467,496 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-V1KQ+hgawj+x8rd2LyxaiPyL7S/apslBKWQ9p8k12S4="
+          "Value": "sha256-62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo="
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.xbed6qpj07.js",
+      "AssetFile": "js/Teacher/script.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000329380764"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3035"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xbed6qpj07"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.xbed6qpj07.js",
+      "AssetFile": "js/Teacher/script.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14491"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xbed6qpj07"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/Teacher/script.xbed6qpj07.js.gz",
+      "AssetFile": "js/Teacher/script.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3035"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:19:23 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xbed6qpj07"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-62xoCTgjJxUbAnfBDTMZa60gQ2rGeKHFeFhPxcH+fwo="
+        },
+        {
+          "Name": "label",
+          "Value": "js/Teacher/script.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3",
+      "AssetFile": "uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 22:37:04 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mrnjm36378.mp3",
+      "AssetFile": "uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 22:37:04 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrnjm36378"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3",
+      "AssetFile": "uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:09:16 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mrnjm36378.mp3",
+      "AssetFile": "uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:09:16 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrnjm36378"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3",
+      "AssetFile": "uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 13:18:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mrnjm36378.mp3",
+      "AssetFile": "uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 13:18:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrnjm36378"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3",
+      "AssetFile": "uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:23:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mrnjm36378.mp3",
+      "AssetFile": "uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "64051"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "audio/mpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 25 May 2026 23:23:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mrnjm36378"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3"
         }
       ]
     }

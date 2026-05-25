@@ -13,10 +13,10 @@
 <div class = "infrastructure">
     <div class = "main">
         <p class = "p-div">Введите код</p>
-        <div class = "input">
-            <input class="input-code" placeholder="#0123"/>
-        </div>
         <form asp-controller="SingView" asp-action="Verify" method="post">
+            <div class = "input">
+                <input class="input-code" name="accessCode" placeholder="#0123"/>
+            </div>
             <button type="submit" class="continue-button">
                 Продолжить
             </button>

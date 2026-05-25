@@ -48,8 +48,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>5593aiavdn</Fingerprint>
-      <Integrity>CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=</Integrity>
+      <Fingerprint>9snzwm0x0g</Fingerprint>
+      <Integrity>KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Teacher\Classes.css'))</OriginalItemSpec>
@@ -174,8 +174,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>ow2px2g1zr</Fingerprint>
-      <Integrity>+CPzGk3yJl5Q/aDggiWJ+aCGXva7+0Ynmg7TBOgiZv0=</Integrity>
+      <Fingerprint>v6aclbz83k</Fingerprint>
+      <Integrity>ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</OriginalItemSpec>
@@ -192,11 +192,83 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>jcxdf7oe5s</Fingerprint>
-      <Integrity>7SqlqjiuvlDUWC8BWVbitD2KKGHq+dTW6AjWdJDBtwQ=</Integrity>
+      <Fingerprint>xbed6qpj07</Fingerprint>
+      <Integrity>M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Teacher\script.js'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3'))">
+      <SourceType>Package</SourceType>
+      <SourceId>LanguageWhisper.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/LanguageWhisper.API</BasePath>
+      <RelativePath>uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>mrnjm36378</Fingerprint>
+      <Integrity>EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3'))">
+      <SourceType>Package</SourceType>
+      <SourceId>LanguageWhisper.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/LanguageWhisper.API</BasePath>
+      <RelativePath>uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>mrnjm36378</Fingerprint>
+      <Integrity>EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3'))">
+      <SourceType>Package</SourceType>
+      <SourceId>LanguageWhisper.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/LanguageWhisper.API</BasePath>
+      <RelativePath>uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>mrnjm36378</Fingerprint>
+      <Integrity>EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3'))">
+      <SourceType>Package</SourceType>
+      <SourceId>LanguageWhisper.API</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/LanguageWhisper.API</BasePath>
+      <RelativePath>uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>mrnjm36378</Fingerprint>
+      <Integrity>EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3'))</OriginalItemSpec>
     </StaticWebAsset>
   </ItemGroup>
 </Project>

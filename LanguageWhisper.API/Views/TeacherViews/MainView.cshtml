@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Главная</title>
-    <link rel="stylesheet" href="css/Teacher/Header.css"/>
-    <link rel="stylesheet" href="css/Teacher/Main.css"/>
+    <link rel="stylesheet" href="~/css/Teacher/Header.css"/>
+    <link rel="stylesheet" href="~/css/Teacher/Main.css"/>
 </head>
 
 <body>
@@ -17,183 +17,74 @@
 </header>
 
 <div class="tasks-container">
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-    <div class="task-card incomplete" data-id="1">
-        <div class="task-number">1</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="2">
-        <div class="task-number">2</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="3">
-        <div class="task-number">3</div>
-        <div class="task-title">Название задания</div>
-    </div><div class="task-card incomplete" data-id="1">
-        <div class="task-number">1</div>
-        <div class="task-title">Название задания</div>
-    </div>
-
-    <div class="task-card incomplete" data-id="2">
-        <div class="task-number">2</div>
-        <div class="task-title">Название задания</div>
-    </div>
+    @{
+        var tasks = ViewBag.Tasks as List<LanguageWhisper.Application.DTOs.TaskDto>;
+        if (tasks != null && tasks.Count > 0)
+        {
+            foreach (var task in tasks)
+            {
+                <div class="task-card incomplete" data-id="@task.Id" data-title="@task.Title" data-text="@task.TextToRead" data-audio="@task.ReferenceAudioUrl">
+                    <div class="task-number">@task.Id</div>
+                    <div class="task-title">@task.Title</div>
+                </div>
+            }
+        }
+    }
 </div>
-
-
+<div/>
 <div class="overlay-add-task" id="addTaskModal">
     <div class="modal-add-task">
         <!-- Кнопка назад -->
-        <button class="back-btn-modal" onclick="closeAddTaskModal()">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M15 18L9 12L15 6" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+        <button type="button" class="back-btn-modal" onclick="closeAddTaskModal()">
+            <img style="width: 20px; height: 20px" src="~/img/back.png" alt="back button">
         </button>
 
         <h2 class="modal-title">Добавить задание</h2>
 
-        <!-- Поле: Название -->
-        <div class="input-group-wrapper">
-            <label class="floating-label">Название</label>
-            <input type="text" class="styled-input" placeholder="">
-        </div>
+        <form asp-controller="TMainView" asp-action="CreateTask" method="post" enctype="multipart/form-data">
+            <!-- Поле: Название -->
+            <div class="input-group-wrapper">
+                <label class="floating-label">Название</label>
+                <input type="text" name="title" class="styled-input" placeholder="">
+            </div>
 
-        <!-- Поле: Текст для чтения -->
-        <div class="input-group-wrapper">
-            <label class="floating-label">Текст для чтения</label>
-            <textarea class="styled-textarea" placeholder=""></textarea>
-        </div>
+            <!-- Поле: Текст для чтения -->
+            <div class="input-group-wrapper">
+                <label class="floating-label">Текст для чтения</label>
+                <textarea name="textToRead" class="styled-textarea" placeholder=""></textarea>
+            </div>
 
-        <!-- Загрузка файла -->
-        <div class="file-upload-section">
-            <p class="file-label-small">Загрузить файл .mp3</p>
+            <!-- Загрузка файла -->
+            <div class="file-upload-section">
+                <p class="file-label-small">Загрузить файл .mp3</p>
+                <input type="file" id="audioFile" name="audioFile" accept=".mp3" style="display: none;" onchange="updateFileName()">
+                <label for="audioFile" class="custom-file-btn">Выбрать</label>
+                <p class="file-name-display" id="fileNameDisplay">Название записи.mp3</p>
+            </div>
 
-            <!-- Скрытый инпут и стилизованная кнопка -->
-            <input type="file" id="audioFile" accept=".mp3" style="display: none;" onchange="updateFileName()">
-            <label for="audioFile" class="custom-file-btn">Выбрать</label>
-
-            <p class="file-name-display" id="fileNameDisplay">Название записи.mp3</p>
-        </div>
-
-        <!-- Кнопка Продолжить -->
-        <button class="continue-btn-modal">Продолжить</button>
+            <!-- Кнопка Продолжить -->
+            <button type="submit" class="continue-btn-modal">Продолжить</button>
+        </form>
     </div>
 </div>
 
-<div class="overlay">
+<div class="overlay" id="taskDetailOverlay">
     <div class="modal">
-        <button class="back-btn">
-            <img style="width: 20px; height: 20px" src="img/back.png" alt="back button">
+        <button class="back-btn" onclick="closeTaskDetailModal()">
+            <img style="width: 20px; height: 20px" src="~/img/back.png" alt="back button">
         </button>
-        <h2 class="modal-title">Название задания</h2>
+        <h2 class="modal-title" id="detailTaskTitle">Название задания</h2>
 
         <div class="modal-task">
             <label class="text-label">Текст для чтения</label>
             <div class="text-area-container">
-                <p class = "task-text">Текст</p>
+                <p class="task-text" id="detailTaskText">Текст</p>
             </div>
 
-            <div class="audio-player">
-                <span>Правильное прочтение.mp3</span>
-                <button class="play-btn">▶</button>
-            </div>
-            <div class="progress-bar">
-                <div class="progress-fill"></div>
+            <div class="audio-player" id="detailAudioPlayer" style="display:none;">
+                <span id="detailAudioFileName">Правильное прочтение.mp3</span>
+                <button class="play-btn" id="detailAudioPlayBtn" onclick="playTaskAudio()">▶</button>
+                <audio id="detailAudioElement" style="display:none;"></audio>
             </div>
         </div>
     </div>
@@ -205,17 +96,19 @@
     <div class="dropdown-header">
         <div class="avatar-circle"></div>
         <div class="user-info">
-            <p class="user-name">ФИО Преподавателя</p>
+            <p class="user-name">@(ViewBag.TeacherName ?? "Преподаватель")</p>
             <p class="user-role">Изменить</p>
         </div>
     </div>
 
     <div class="dropdown-menu">
-        <button class="menu-item">Классы</button>
-        <button class="menu-item logout-btn-dropdown">Выйти</button>
+        <button class="menu-item" onclick="window.location.href='/Classes/Classes'">Классы</button>
+        <form asp-controller="TMainView" asp-action="LogOut" method="post" style="display:contents">
+            <button type="submit" class="menu-item logout-btn-dropdown">Выйти</button>
+        </form>
     </div>
 </div>
 
-<script src="js/Teacher/script.js"></script>
+<script src="~/js/Teacher/script.js"></script>
 </body>
 </html>

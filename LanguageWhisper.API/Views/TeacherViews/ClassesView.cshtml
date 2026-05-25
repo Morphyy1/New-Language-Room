@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <title>Классы</title>
-    <link rel="stylesheet" href="css/Teacher/Header.css"/>
-    <link rel="stylesheet" href="css/Teacher/Classes.css"/>
+    <link rel="stylesheet" href="~/css/Teacher/Header.css"/>
+    <link rel="stylesheet" href="~/css/Teacher/Classes.css"/>
 </head>
 <body>
   <header>
     <div class = "header-class">
-      <button class="addClass-btn">
+      <button class="addClass-btn" onclick="openAddClassModal()">
         <img src="img/AddClass.png" alt=""/>
       </button>
       <button class = "profile">
@@ -17,37 +17,50 @@
     </div>
   </header>
 
+  <div class="class-modal-overlay" id="addClassModalOverlay">
+    <div class="class-modal" style="max-width: 450px;">
+      <button type="button" class="back-btn-class" onclick="closeAddClassModal()">
+        <img style="width: 20px; height: 20px" src="img/back.png" alt=""/>
+      </button>
+      <h2 class="modal-class-title">Добавить класс</h2>
+      <form asp-controller="Classes" asp-action="CreateClass" method="post" style="padding: 0 30px 30px; display:flex; flex-direction:column; gap:20px;">
+        <div class="input-group-wrapper">
+          <label class="floating-label">Название класса</label>
+          <input type="text" name="className" class="styled-input" placeholder="" required>
+        </div>
+        <div class="input-group-wrapper">
+          <label class="floating-label">Описание</label>
+          <textarea name="description" class="styled-textarea" placeholder=""></textarea>
+        </div>
+        <button type="submit" class="continue-btn-modal">Создать</button>
+      </form>
+    </div>
+  </div>
+
   <div class="classes-container">
-      <div class="class-card">
-          <div class="class-info">
-              <span class="class-name">Англ 3А</span>
-              <span class="student-count">28 учеников</span>
-          </div>
-          <div class="progress-bar-green"></div>
-      </div>
-
-      <div class="class-card">
-          <div class="class-info">
-              <span class="class-name">Англ 3А</span>
-              <span class="student-count">28 учеников</span>
-          </div>
-          <div class="progress-bar-green"></div>
-      </div>
-
-      <div class="class-card">
-          <div class="class-info">
-              <span class="class-name">Англ 3А</span>
-              <span class="student-count">28 учеников</span>
-          </div>
-          <div class="progress-bar-green"></div>
-      </div>
+    @{
+        var classList = ViewBag.Classes as List<LanguageWhisper.Application.DTOs.ClassDto>;
+        if (classList != null && classList.Count > 0)
+        {
+            foreach (var cls in classList)
+            {
+                <div class="class-card" data-class-id="@cls.Id" data-class-name="@cls.ClassName">
+                    <div class="class-info">
+                        <span class="class-name">@cls.ClassName</span>
+                        <span class="student-count">@cls.StudentCount учеников</span>
+                    </div>
+                    <div class="progress-bar-green"></div>
+                </div>
+            }
+        }
+    }
   </div>
 
   <div class="class-modal-overlay" id="classModalOverlay">
       <div class="class-modal">
           <!-- Кнопка назад -->
           <button class="back-btn-class" onclick="closeClassModal()">
-              <img style="width: 20px; height: 20px" src="img/back.png" alt=""/>
+              <img style="width: 20px; height: 20px" src="~/img/back.png" alt="back button">
           </button>
 
           <!-- Заголовок модалки -->
@@ -55,187 +68,26 @@
 
           <!-- Две колонки -->
           <div class="class-modal-content">
-              <!-- Левая колонка: Список учеников -->
-              <div class="students-list">
-                  <div class="student-card active" data-student-id="0892">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 3 из 12</p>
-                      </div>
-                      <span class="student-id">#0892</span>
-                  </div>
+          <!-- Левая колонка: Список учеников -->
+          <div class="students-list">
+            <button class="assign-tasks-btn" onclick="assignTasksForClass()">Назначить задания</button>
+            <input type="hidden" id="currentClassId" value=""/>
+            <div id="studentsContainer"></div>
+            <div style="margin-top:15px; padding-top:15px; border-top:1px solid #eee;">
+              <form asp-controller="Classes" asp-action="AddStudent" method="post" style="display:flex; flex-direction:column; gap:10px;">
+                <input type="hidden" name="classId" id="addStudentClassId" value=""/>
+                <input type="text" name="fullName" class="styled-input" placeholder="ФИО ученика" required style="width:100%; padding:8px; border-radius:8px; border:1px solid #ccc;"/>
+                <button type="submit" class="continue-btn-modal" style="width:100%;">Добавить ученика</button>
+              </form>
+            </div>
+          </div>
 
-                  <div class="student-card" data-student-id="0892">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 3 из 12</p>
-                      </div>
-                      <span class="student-id">#0892</span>
-                  </div>
-
-                  <div class="student-card " data-student-id="0892">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 3 из 12</p>
-                      </div>
-                      <span class="student-id">#0892</span>
-                  </div>
-
-                  <div class="student-card " data-student-id="0892">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 3 из 12</p>
-                      </div>
-                      <span class="student-id">#0892</span>
-                  </div>
-
-                  <div class="student-card " data-student-id="0892">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 3 из 12</p>
-                      </div>
-                      <span class="student-id">#0892</span>
-                  </div>
-
-                  <div class="student-card" data-student-id="1092">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 0 из 12</p>
-                      </div>
-                      <span class="student-id">#1092</span>
-                  </div>
-
-                  <div class="student-card" data-student-id="082">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 0 из 12</p>
-                      </div>
-                      <span class="student-id">#082</span>
-                  </div>
-
-                  <div class="student-card" data-student-id="992">
-                      <div class="student-info">
-                          <p class="student-name">Лавринович Станислав Дмитриевич</p>
-                          <p class="student-progress-text">Заданий 0 из 12</p>
-                      </div>
-                      <span class="student-id">#992</span>
-                  </div>
-              </div>
-
-              <!-- Правая колонка: Детали ученика -->
-              <div class="student-details">
+              <div class="student-details" id="studentDetails">
                   <div class="details-header">
-                      <p class="details-student-name">Лавринович Станислав Дмитриевич</p>
-                      <p class="details-progress-text">Заданий 3 из 12</p>
+                      <p class="details-student-name" id="detailsStudentName">Выберите ученика</p>
+                      <p class="details-progress-text" id="detailsProgressText"></p>
                   </div>
-
-                  <div class="tasks-list">
-
-                      <div class="task-item uncompleted" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">88%</span>
-                          </div>
-                          <!-- Скрытые детали -->
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Here is the text that the student was supposed to read aloud.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-
-                      <!-- Задание 2 -->
-                      <div class="task-item completed" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">99%</span>
-                          </div>
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Another task text goes here for demonstration purposes.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик_2.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-
-                      <!-- Задание 3 -->
-                      <div class="task-item completed" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">99%</span>
-                          </div>
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Third task example text.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик_3.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-
-                      <div class="task-item completed" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">99%</span>
-                          </div>
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Third task example text.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик_3.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-
-                      <div class="task-item completed" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">99%</span>
-                          </div>
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Third task example text.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик_3.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-
-                      <div class="task-item completed" onclick="toggleTaskDetails(this)">
-                          <div class="task-header">
-                              <span class="task-name">Название задания</span>
-                              <span class="task-percent">99%</span>
-                          </div>
-                          <div class="task-details-hidden">
-                              <div class="task-text-block">
-                                  <label class="mini-label">Текст задания</label>
-                                  <p class="task-text-content">Third task example text.</p>
-                              </div>
-                              <div class="audio-player-block">
-                                  <span class="audio-file">Ученик_3.mp3</span>
-                                  <button class="play-btn-small">▶</button>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
+                  <div class="tasks-list" id="tasksList"></div>
               </div>
           </div>
       </div>
@@ -247,17 +99,19 @@
       <div class="dropdown-header">
           <div class="avatar-circle"></div>
           <div class="user-info">
-              <p class="user-name">ФИО Преподавателя</p>
+              <p class="user-name">@(ViewBag.TeacherName ?? "Преподаватель")</p>
               <p class="user-role">Изменить</p>
           </div>
       </div>
 
       <div class="dropdown-menu">
-          <button class="menu-item">Классы</button>
-          <button class="menu-item logout-btn-dropdown">Выйти</button>
+          <button class="menu-item" onclick="window.location.href='/Classes/Classes'">Классы</button>
+          <form asp-controller="TMainView" asp-action="LogOut" method="post" style="display:contents">
+              <button type="submit" class="menu-item logout-btn-dropdown">Выйти</button>
+          </form>
       </div>
   </div>
 
-    <script src="js/Teacher/script.js"></script>
+    <script src="~/js/Teacher/script.js?v=2"></script>
 </body>
 </html>

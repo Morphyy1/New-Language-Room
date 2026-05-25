@@ -45,6 +45,22 @@
       "PackagePath": "staticwebassets\\js\\Teacher\\script.js"
     },
     {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\uploads\\audio\\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3",
+      "PackagePath": "staticwebassets\\uploads\\audio\\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\uploads\\audio\\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3",
+      "PackagePath": "staticwebassets\\uploads\\audio\\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\uploads\\audio\\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3",
+      "PackagePath": "staticwebassets\\uploads\\audio\\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3"
+    },
+    {
+      "Id": "C:\\Users\\Admin\\RiderProjects\\LanguageWhisper\\LanguageWhisper.API\\wwwroot\\uploads\\audio\\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3",
+      "PackagePath": "staticwebassets\\uploads\\audio\\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3"
+    },
+    {
       "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.LanguageWhisper.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
     },

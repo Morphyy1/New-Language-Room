@@ -24,17 +24,17 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-0Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6600"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u00220Z8K/S4taydpYYMc0M97ax52o4flQA6aaCvk1o4OCpA=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:01:44 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/css/Teacher/Classes.5593aiavdn.css">
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/css/Teacher/Classes.9snzwm0x0g.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Teacher\Classes.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"5593aiavdn"},{"Name":"integrity","Value":"sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="},{"Name":"label","Value":"_content/LanguageWhisper.API/css/Teacher/Classes.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8389"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:13:25 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9snzwm0x0g"},{"Name":"integrity","Value":"sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="},{"Name":"label","Value":"_content/LanguageWhisper.API/css/Teacher/Classes.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"8815"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:06:11 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/css/Teacher/Classes.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Teacher\Classes.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8389"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022CYML/BIeu5slKoSZBd9mBppduegN4wp/ONZVeO77tEc=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:13:25 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"8815"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022KdtdyyvWNwsY1cd2Mh5D0Y4jLHcWHNnDiz5zJlwRQaU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:06:11 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/css/Teacher/Header.9eag90001m.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Teacher\Header.css'))</AssetFile>
@@ -111,26 +111,74 @@
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-\u002BCPzGk3yJl5Q/aDggiWJ\u002BaCGXva7\u002B0Ynmg7TBOgiZv0="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1150"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022\u002BCPzGk3yJl5Q/aDggiWJ\u002BaCGXva7\u002B0Ynmg7TBOgiZv0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:03:59 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2529"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:22:25 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.ow2px2g1zr.js">
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.v6aclbz83k.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"ow2px2g1zr"},{"Name":"integrity","Value":"sha256-\u002BCPzGk3yJl5Q/aDggiWJ\u002BaCGXva7\u002B0Ynmg7TBOgiZv0="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Student/script.js"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1150"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022\u002BCPzGk3yJl5Q/aDggiWJ\u002BaCGXva7\u002B0Ynmg7TBOgiZv0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:03:59 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Teacher/script.jcxdf7oe5s.js">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Teacher\script.js'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"jcxdf7oe5s"},{"Name":"integrity","Value":"sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq\u002BdTW6AjWdJDBtwQ="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Teacher/script.js"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7904"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00227SqlqjiuvlDUWC8BWVbitD2KKGHq\u002BdTW6AjWdJDBtwQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:07:17 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"v6aclbz83k"},{"Name":"integrity","Value":"sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Student/script.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2529"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:22:25 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Teacher/script.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Teacher\script.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7SqlqjiuvlDUWC8BWVbitD2KKGHq\u002BdTW6AjWdJDBtwQ="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7904"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00227SqlqjiuvlDUWC8BWVbitD2KKGHq\u002BdTW6AjWdJDBtwQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:07:17 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"14491"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:19:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Teacher/script.xbed6qpj07.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Teacher\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xbed6qpj07"},{"Name":"integrity","Value":"sha256-M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Teacher/script.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"14491"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022M7h0MM4fTcCwm3zMlouxiUHYeaSG27ZijnS55TLPCVE=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:19:23 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 22:37:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mrnjm36378.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\3b14c2b004a44fbb9cd6b68fe9092b3f_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mrnjm36378"},{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="},{"Name":"label","Value":"_content/LanguageWhisper.API/uploads/audio/3b14c2b004a44fbb9cd6b68fe9092b3f_\u0417\u0432\u0443\u043A \u0432\u043E\u044E\u0449\u0435\u0439 \u0441\u043E\u0431\u0430\u043A\u0438.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 22:37:04 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:09:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mrnjm36378.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\6c184914202046b89a33ec74c1c66a30_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mrnjm36378"},{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="},{"Name":"label","Value":"_content/LanguageWhisper.API/uploads/audio/6c184914202046b89a33ec74c1c66a30_\u0417\u0432\u0443\u043A \u0432\u043E\u044E\u0449\u0435\u0439 \u0441\u043E\u0431\u0430\u043A\u0438.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:09:16 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 13:18:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mrnjm36378.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\8d8e308baef64f0c970681dab7d0c0ba_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mrnjm36378"},{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="},{"Name":"label","Value":"_content/LanguageWhisper.API/uploads/audio/8d8e308baef64f0c970681dab7d0c0ba_\u0417\u0432\u0443\u043A \u0432\u043E\u044E\u0449\u0435\u0439 \u0441\u043E\u0431\u0430\u043A\u0438.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 13:18:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:23:06 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/uploads/audio/b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mrnjm36378.mp3">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\audio\b4220dd87c81438bb95f951204fef63c_Звук воющей собаки.mp3'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"mrnjm36378"},{"Name":"integrity","Value":"sha256-EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg="},{"Name":"label","Value":"_content/LanguageWhisper.API/uploads/audio/b4220dd87c81438bb95f951204fef63c_\u0417\u0432\u0443\u043A \u0432\u043E\u044E\u0449\u0435\u0439 \u0441\u043E\u0431\u0430\u043A\u0438.mp3"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"64051"},{"Name":"Content-Type","Value":"audio/mpeg"},{"Name":"ETag","Value":"\u0022EuE9923nrjwiaKFbTKaOz/Pw9ntEDeKpBStPqQoO/hg=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:23:06 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
   </ItemGroup>
 </Project>

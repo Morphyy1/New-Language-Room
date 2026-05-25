@@ -3,13 +3,11 @@
     modal.classList.add('active');
 }
 
-// Функция закрытия модального окна
 function closeAddTaskModal() {
     const modal = document.getElementById('addTaskModal');
     modal.classList.remove('active');
 }
 
-// Функция обновления имени файла при выборе
 function updateFileName() {
     const fileInput = document.getElementById('audioFile');
     const fileNameDisplay = document.getElementById('fileNameDisplay');
@@ -21,83 +19,315 @@ function updateFileName() {
     }
 }
 
-// Привязываем клик на кнопку "Добавить задание" в хедере
+function openTaskDetailModal(title, text, audioUrl) {
+    document.getElementById('detailTaskTitle').textContent = title;
+    document.getElementById('detailTaskText').textContent = text;
+
+    var player = document.getElementById('detailAudioPlayer');
+    var audioEl = document.getElementById('detailAudioElement');
+    var fileNameEl = document.getElementById('detailAudioFileName');
+
+    if (audioUrl) {
+        player.style.display = 'flex';
+        audioEl.src = audioUrl;
+        fileNameEl.textContent = audioUrl.split('/').pop() || 'Аудиофайл.mp3';
+    } else {
+        player.style.display = 'none';
+        audioEl.src = '';
+    }
+
+    var overlay = document.getElementById('taskDetailOverlay');
+    overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeTaskDetailModal() {
+    var audioEl = document.getElementById('detailAudioElement');
+    if (audioEl) {
+        audioEl.pause();
+        audioEl.currentTime = 0;
+    }
+
+    var overlay = document.getElementById('taskDetailOverlay');
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+function playTaskAudio() {
+    var audioEl = document.getElementById('detailAudioElement');
+    var btn = document.getElementById('detailAudioPlayBtn');
+
+    if (audioEl.paused) {
+        audioEl.play();
+        btn.textContent = '⏸';
+    } else {
+        audioEl.pause();
+        btn.textContent = '▶';
+    }
+
+    audioEl.onended = function() {
+        btn.textContent = '▶';
+    };
+}
+
+function openClassModal(className, classId) {
+    const modal = document.getElementById('classModalOverlay');
+    const title = document.querySelector('.modal-class-title');
+
+    if (title) {
+        title.textContent = className;
+    }
+
+    const classIdInput = document.getElementById('currentClassId');
+    const addStudentClassId = document.getElementById('addStudentClassId');
+    if (classIdInput) classIdInput.value = classId;
+    if (addStudentClassId) addStudentClassId.value = classId;
+
+    var detailsName = document.getElementById('detailsStudentName');
+    var detailsProgress = document.getElementById('detailsProgressText');
+    var tasksList = document.getElementById('tasksList');
+    if (detailsName) detailsName.textContent = 'Выберите ученика';
+    if (detailsProgress) detailsProgress.textContent = '';
+    if (tasksList) tasksList.innerHTML = '';
+
+    loadStudents(classId);
+
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function loadStudents(classId) {
+    fetch('/Classes/GetStudents?classId=' + classId)
+        .then(function(r) { return r.json(); })
+        .then(function(students) {
+            var container = document.getElementById('studentsContainer');
+            container.innerHTML = '';
+            if (students.length === 0) {
+                container.innerHTML = '<p style="color:#888; text-align:center; padding:20px;">Нет учеников</p>';
+                return;
+            }
+            students.forEach(function(s) {
+                var card = document.createElement('div');
+                card.className = 'student-card';
+                card.setAttribute('data-student-id', s.id);
+                card.innerHTML =
+                    '<div class="student-info"><p class="student-name">' + s.fullName + '</p><p class="student-progress-text">Код: ' + s.accessCode + '</p></div>' +
+                    '<span class="student-id">' + s.accessCode + '</span>';
+                card.addEventListener('click', function() {
+                    container.querySelectorAll('.student-card').forEach(function(c) { c.classList.remove('active'); });
+                    this.classList.add('active');
+                    loadStudentDetails(s.id, s.fullName);
+                });
+                container.appendChild(card);
+            });
+        });
+}
+
+function loadStudentDetails(studentId, studentName) {
+    var detailsName = document.getElementById('detailsStudentName');
+    var detailsProgress = document.getElementById('detailsProgressText');
+    var tasksList = document.getElementById('tasksList');
+
+    if (detailsName) detailsName.textContent = studentName || 'Загрузка...';
+    if (detailsProgress) detailsProgress.textContent = 'Загрузка...';
+    if (tasksList) tasksList.innerHTML = '';
+
+    fetch('/Classes/GetStudentDetails?studentId=' + studentId)
+        .then(function(r) {
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            return r.json();
+        })
+        .then(function(data) {
+            if (detailsName) detailsName.textContent = data.fullName;
+            if (detailsProgress) {
+                detailsProgress.textContent = 'Заданий ' + data.completedTasks + ' из ' + data.totalTasks;
+            }
+            if (tasksList) {
+                tasksList.innerHTML = '';
+                if (data.tasks.length === 0) {
+                    tasksList.innerHTML = '<p style="color:#888; text-align:center; padding:20px;">Нет заданий</p>';
+                    return;
+                }
+                data.tasks.forEach(function(task) {
+                    var itemClass = task.status === 'Completed' ? 'completed' : 'uncompleted';
+                    var percentText = task.overallScore != null ? task.overallScore + '%' : '—';
+                    var refAudioHtml = '';
+                    if (task.referenceAudioUrl) {
+                        var refName = task.referenceAudioUrl.split('/').pop() || 'Правильное прочтение.mp3';
+                        refAudioHtml =
+                            '<div class="audio-player-block">' +
+                                '<span class="audio-file">' + refName + '</span>' +
+                                '<button class="play-btn-small" onclick="playStudentAudioFromUrl(\'' + task.referenceAudioUrl + '\', this)">▶</button>' +
+                            '</div>';
+                    }
+                    var studentAudioHtml = '';
+                    if (task.studentAudioUrl) {
+                        var fileName = task.studentAudioUrl.split('/').pop() || 'Запись.mp3';
+                        studentAudioHtml =
+                            '<div class="audio-player-block">' +
+                                '<span class="audio-file">' + fileName + '</span>' +
+                                '<button class="play-btn-small" onclick="playStudentAudioFromUrl(\'' + task.studentAudioUrl + '\', this)">▶</button>' +
+                            '</div>';
+                    }
+                    var errorsHtml = '';
+                    if (task.errors && task.errors.length > 0) {
+                        var errorsList = task.errors.map(function(e) {
+                            return '<span style="color:red;">"' + e.expectedWord + '"</span>';
+                        }).join(', ');
+                        errorsHtml = '<div class="task-text-block"><label class="mini-label">Ошибки</label><p class="task-text-content" style="color:#d32f2f;">' + errorsList + '</p></div>';
+                    }
+
+                    var item = document.createElement('div');
+                    item.className = 'task-item ' + itemClass;
+                    item.innerHTML =
+                        '<div class="task-header" onclick="toggleTaskDetails(this.parentElement)">' +
+                            '<span class="task-name">' + escapeHtml(task.title) + '</span>' +
+                            '<span class="task-percent">' + percentText + '</span>' +
+                        '</div>' +
+                        '<div class="task-details-hidden">' +
+                            '<div class="task-text-block">' +
+                                '<label class="mini-label">Текст задания</label>' +
+                                '<p class="task-text-content">' + escapeHtml(task.textToRead) + '</p>' +
+                            '</div>' +
+                            refAudioHtml +
+                            studentAudioHtml +
+                            errorsHtml +
+                        '</div>';
+                    tasksList.appendChild(item);
+                });
+            }
+        })
+        .catch(function() {
+            if (detailsProgress) detailsProgress.textContent = 'Ошибка загрузки';
+        });
+}
+
+function escapeHtml(text) {
+    var div = document.createElement('div');
+    div.appendChild(document.createTextNode(text));
+    return div.innerHTML;
+}
+
+function playStudentAudioFromUrl(url, btn) {
+    var existing = document.getElementById('tempAudioPlayer');
+    if (!existing) {
+        existing = document.createElement('audio');
+        existing.id = 'tempAudioPlayer';
+        existing.style.display = 'none';
+        document.body.appendChild(existing);
+    }
+    if (existing.src !== url) {
+        existing.src = url;
+    }
+    if (existing.paused) {
+        existing.play();
+        btn.textContent = '⏸';
+    } else {
+        existing.pause();
+        btn.textContent = '▶';
+    }
+    existing.onended = function() {
+        btn.textContent = '▶';
+    };
+}
+
+function assignTasksForClass() {
+    var classId = document.getElementById('currentClassId').value;
+    if (classId) {
+        window.location.href = '/SetTasks/SetTasksView?classId=' + classId;
+    }
+}
+
+function closeClassModal() {
+    var tempAudio = document.getElementById('tempAudioPlayer');
+    if (tempAudio) {
+        tempAudio.pause();
+        tempAudio.currentTime = 0;
+    }
+    const modal = document.getElementById('classModalOverlay');
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+function openAddClassModal() {
+    const modal = document.getElementById('addClassModalOverlay');
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeAddClassModal() {
+    const modal = document.getElementById('addClassModalOverlay');
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+}
+
+function toggleTaskDetails(taskItem) {
+    taskItem.classList.toggle('active');
+
+    const allTasks = document.querySelectorAll('.task-item');
+    allTasks.forEach(function(item) {
+        if (item !== taskItem) {
+            item.classList.remove('active');
+        }
+    });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
-    const addBtn = document.querySelector('.addTask-btn');
+    var addBtn = document.querySelector('.addTask-btn');
     if (addBtn) {
         addBtn.addEventListener('click', openAddTaskModal);
     }
 
-    // Закрытие по клику на фон (оверлей)
-    const overlay = document.getElementById('addTaskModal');
-    overlay.addEventListener('click', function(event) {
-        if (event.target === overlay) {
-            closeAddTaskModal();
-        }
-    });
-});
-
-
-document.addEventListener('DOMContentLoaded', function() {
-    const overlay = document.querySelector('.overlay');
-    const taskCards = document.querySelectorAll('.task-card');
-    const backBtn = document.querySelector('.back-btn');
-
-    function openModal() {
-        if (overlay) {
-            overlay.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
+    var addOverlay = document.getElementById('addTaskModal');
+    if (addOverlay) {
+        addOverlay.addEventListener('click', function(event) {
+            if (event.target === addOverlay) {
+                closeAddTaskModal();
+            }
+        });
     }
 
-    function closeModal() {
-        if (overlay) {
-            overlay.classList.remove('active');
-            document.body.style.overflow = '';
-        }
-    }
-
-    taskCards.forEach(card => {
-        card.addEventListener('click', openModal);
+    var taskCards = document.querySelectorAll('.task-card');
+    taskCards.forEach(function(card) {
+        card.addEventListener('click', function(e) {
+            var title = this.getAttribute('data-title') || 'Без названия';
+            var text = this.getAttribute('data-text') || '';
+            var audio = this.getAttribute('data-audio') || '';
+            openTaskDetailModal(title, text, audio || null);
+        });
     });
 
-    if (backBtn) {
-        backBtn.addEventListener('click', closeModal);
-    }
-
-    if (overlay) {
-        overlay.addEventListener('click', function(event) {
-            if (event.target === overlay) {
-                closeModal();
+    var detailOverlay = document.getElementById('taskDetailOverlay');
+    if (detailOverlay) {
+        detailOverlay.addEventListener('click', function(event) {
+            if (event.target === detailOverlay) {
+                closeTaskDetailModal();
             }
         });
     }
 
     document.addEventListener('keydown', function(event) {
-        if (event.key === 'Escape' && overlay.classList.contains('active')) {
-            closeModal();
+        if (event.key === 'Escape') {
+            if (document.getElementById('taskDetailOverlay').classList.contains('active')) {
+                closeTaskDetailModal();
+            }
         }
     });
-});
 
-document.addEventListener('DOMContentLoaded', function() {
-    const profileBtn = document.querySelector('.profile');
-    const profileDropdown = document.getElementById('profileDropdown');
-    const profileOverlay = document.getElementById('profileOverlay');
+    var profileBtn = document.querySelector('.profile');
+    var profileDropdown = document.getElementById('profileDropdown');
+    var profileOverlay = document.getElementById('profileOverlay');
 
     if (profileBtn && profileDropdown && profileOverlay) {
-        // Открытие/закрытие dropdown + overlay
         profileBtn.addEventListener('click', function(e) {
             e.stopPropagation();
             toggleProfileMenu();
         });
 
-        // Закрыть при клике на overlay
         profileOverlay.addEventListener('click', function() {
             closeProfileMenu();
         });
 
-        // Закрыть при клике вне dropdown (на всякий случай)
         document.addEventListener('click', function(e) {
             if (!profileDropdown.contains(e.target) && !profileBtn.contains(e.target)) {
                 closeProfileMenu();
@@ -106,7 +336,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function toggleProfileMenu() {
-        const isActive = profileDropdown.classList.contains('active');
+        var isActive = profileDropdown.classList.contains('active');
         if (isActive) {
             closeProfileMenu();
         } else {
@@ -123,104 +353,31 @@ document.addEventListener('DOMContentLoaded', function() {
         profileDropdown.classList.remove('active');
         profileOverlay.classList.remove('active');
     }
-});
 
-
-
-function openClassModal(className) {
-    const modal = document.getElementById('classModalOverlay');
-    const title = document.querySelector('.modal-class-title');
-
-    if (title) {
-        title.textContent = className; // Устанавливаем название класса
-    }
-
-    modal.classList.add('active');
-    document.body.style.overflow = 'hidden'; // Блокируем скролл страницы
-}
-
-// Закрытие модального окна
-function closeClassModal() {
-    const modal = document.getElementById('classModalOverlay');
-    modal.classList.remove('active');
-    document.body.style.overflow = ''; // Возвращаем скролл
-}
-
-// При клике на карточку класса — открываем модалку
-document.addEventListener('DOMContentLoaded', function() {
-    const classCards = document.querySelectorAll('.class-card');
-
-    classCards.forEach(card => {
+    var classCards = document.querySelectorAll('.class-card');
+    classCards.forEach(function(card) {
         card.addEventListener('click', function() {
-            const className = this.querySelector('.class-name').textContent;
-            openClassModal(className);
+            var className = this.querySelector('.class-name').textContent;
+            var classId = this.getAttribute('data-class-id');
+            openClassModal(className, classId);
         });
     });
 
-    // Закрытие по клику на overlay
-    const overlay = document.getElementById('classModalOverlay');
-    overlay.addEventListener('click', function(e) {
-        if (e.target === overlay) {
-            closeClassModal();
-        }
-    });
-
-    // Переключение активного ученика
-    const studentCards = document.querySelectorAll('.student-card');
-    studentCards.forEach(card => {
-        card.addEventListener('click', function() {
-            // Убираем активный класс у всех
-            studentCards.forEach(c => c.classList.remove('active'));
-            // Добавляем текущему
-            this.classList.add('active');
-
-            // Здесь можно добавить логику загрузки данных ученика
-            const studentId = this.getAttribute('data-student-id');
-            console.log('Выбран ученик:', studentId);
-        });
-    });
-});
-
-function toggleTaskDetails(taskItem) {
-    // Переключаем класс 'active' у нажатого элемента
-    taskItem.classList.toggle('active');
-
-    // ОПЦИОНАЛЬНО: Если хотите, чтобы открывалось только одно задание за раз,
-    // раскомментируйте следующие строки:
-
-    const allTasks = document.querySelectorAll('.task-item');
-    allTasks.forEach(item => {
-        if (item !== taskItem) {
-            item.classList.remove('active');
-        }
-    });
-}
-
-
-document.addEventListener('DOMContentLoaded', function() {
-    const taskCards = document.querySelectorAll('.task-card');
-
-    taskCards.forEach(card => {
-        card.addEventListener('click', function() {
-            const currentStatus = this.getAttribute('data-status');
-
-            // Цикл: none -> selected -> completed -> none
-            if (currentStatus === 'none') {
-                this.setAttribute('data-status', 'selected');
-            } else {
-                this.setAttribute('data-status', 'none');
+    var classOverlay = document.getElementById('classModalOverlay');
+    if (classOverlay) {
+        classOverlay.addEventListener('click', function(e) {
+            if (e.target === classOverlay) {
+                closeClassModal();
             }
         });
-    });
+    }
 
-    // Кнопки "Назад" и "Далее" можно обработать позже
-    document.querySelector('.back-btn').addEventListener('click', () => {
-        console.log('Назад');
-        // window.history.back(); или редирект
-    });
-
-    document.querySelector('.next-btn').addEventListener('click', () => {
-        console.log('Далее');
-        // Логика сохранения выбранных заданий
-    });
+    var addClassOverlay = document.getElementById('addClassModalOverlay');
+    if (addClassOverlay) {
+        addClassOverlay.addEventListener('click', function(e) {
+            if (e.target === addClassOverlay) {
+                closeAddClassModal();
+            }
+        });
+    }
 });

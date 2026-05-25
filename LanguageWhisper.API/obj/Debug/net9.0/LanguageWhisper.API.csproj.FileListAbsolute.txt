@@ -31,11 +31,8 @@ C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\LanguageWhisper.API.genruntimeconfig.cache
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\ref\LanguageWhisper.API.dll
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\2x72nm4tv8-1cqq8wdpus.gz
-C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\4gyrgt3lej-ow2px2g1zr.gz
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\q3dvhnkpus-9eag90001m.gz
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\gmxaysoycb-ccchta89a9.gz
-C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\o1hvazao4p-jcxdf7oe5s.gz
-C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\edqb70g407-5593aiavdn.gz
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\9k16jxuhtd-20em00w03g.gz
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\LanguageWhisper.API.sourcelink.json
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\Humanizer.dll
@@ -262,3 +259,14 @@ C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\LanguageWhisper.API.csproj.AssemblyReference.cache
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\Language.2C59C94C.Up2Date
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Application.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Domain.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Infrastructure.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Application.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Domain.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\LanguageWhisper.Infrastructure.pdb
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\Npgsql.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\edqb70g407-9snzwm0x0g.gz
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\o1hvazao4p-xbed6qpj07.gz
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\4gyrgt3lej-v6aclbz83k.gz

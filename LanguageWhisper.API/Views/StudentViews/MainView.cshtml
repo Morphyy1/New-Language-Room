@@ -16,48 +16,49 @@
   </div>
 </header>
 <div class="container">
-  <div class="profile-card">
-    <div class="profile-info">
-      <h2>Лавринович Станислав Дмитриевич</h2>
-      <p>Выполнено 2 из 3</p>
-    </div>
-    <div class="profile-id">#0892</div>
-  </div>
-
-  <div class="tasks-container">
-    <div class="task-card completed" data-id="1">
-      <div class="task-number">1</div>
-      <div class="task-title">Название задания</div>
+    <div class="profile-card">
+        <div class="profile-info">
+            <h2>@(ViewBag.StudentName ?? "Ученик")</h2>
+            <p>@(ViewBag.ClassName ?? "")</p>
+        </div>
+        <div class="profile-id">@(ViewBag.AccessCode ?? "")</div>
     </div>
 
-    <div class="task-card completed" data-id="2">
-      <div class="task-number">2</div>
-      <div class="task-title">Название задания</div>
+    <div class="tasks-container">
+        @{
+            var studentTasks = ViewBag.Tasks as List<LanguageWhisper.Application.DTOs.StudentTaskDto>;
+            if (studentTasks != null && studentTasks.Count > 0)
+            {
+                foreach (var task in studentTasks)
+                {
+                    var cardClass = task.Status == "Completed" ? "completed" : "incomplete";
+                    <div class="task-card @cardClass" data-id="@task.TaskId" data-title="@task.Title" data-text="@task.TextToRead" data-audio="@task.ReferenceAudioUrl">
+                        <div class="task-number">@task.TaskId</div>
+                        <div class="task-title">@task.Title</div>
+                    </div>
+                }
+            }
+        }
     </div>
-
-    <div class="task-card incomplete" data-id="3">
-      <div class="task-number">3</div>
-      <div class="task-title">Название задания</div>
-    </div>
-  </div>
 </div>
 
-<div class="overlay">
+<div class="overlay" id="studentTaskOverlay">
   <div class="modal">
-    <button class="back-btn">
+    <button class="back-btn" onclick="closeStudentTaskModal()">
       <img style="width: 20px; height: 20px" src="~/img/back.png" alt="back button">
     </button>
-    <h2 class="modal-title">Название задания</h2>
+    <h2 class="modal-title" id="studentTaskTitle">Название задания</h2>
 
     <div class="modal-task">
       <label class="text-label">Текст для чтения</label>
       <div class="text-area-container">
-        <p class = "task-text">Текст</p>
+        <p class = "task-text" id="studentTaskText">Текст</p>
       </div>
 
-      <div class="audio-player">
-        <span>Правильное прочтение.mp3</span>
-        <button class="play-btn">▶</button>
+      <div class="audio-player" id="studentAudioPlayer" style="display:none;">
+        <span id="studentAudioFileName">Правильное прочтение.mp3</span>
+        <button class="play-btn" id="studentAudioPlayBtn" onclick="playStudentAudio()">▶</button>
+        <audio id="studentAudioElement" style="display:none;"></audio>
       </div>
       <div class="progress-bar">
         <div class="progress-fill"></div>
@@ -66,16 +67,16 @@
       <div class = "exception">
         <p class = "text-label" style="color: red; width: 60px">Ошибки</p>
         <div class = "text-exception">
-          <p class = "message-exc">Неправильное произношение “friends”, начните заново с этого слова</p>
+          <p class = "message-exc" id="studentErrorText">Неправильное произношение “friends”, начните заново с этого слова</p>
         </div>
       </div>
 
-      <button class="start-btn">Начать чтение</button>
+      <button class="start-btn" id="studentStartBtn">Начать чтение</button>
     </div>
 
     <div class = "modal-success">
       <div class="good-card">
-        <img style="margin-bottom: 30px" src="img/Face.png" alt="Тут должна быть крутая картинка"/>
+        <img style="margin-bottom: 30px" src="img/Face.png" alt=""/>
         <p class = "good-text">Поздравляем!!<br>
           Вы успешно справились с заданием на <span style="color: green; font-weight: bold">98%</span>, продолжайте в том же духе</p>
       </div>

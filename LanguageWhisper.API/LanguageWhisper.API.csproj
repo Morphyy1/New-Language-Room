@@ -8,6 +8,16 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\LanguageWhisper.Application\LanguageWhisper.Application.csproj" />
+      <ProjectReference Include="..\LanguageWhisper.Domain\LanguageWhisper.Domain.csproj" />
+      <ProjectReference Include="..\LanguageWhisper.Infrastructure\LanguageWhisper.Infrastructure.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.12">
+        <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        <PrivateAssets>all</PrivateAssets>
+      </PackageReference>
       <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="9.0.12" />
     </ItemGroup>
 

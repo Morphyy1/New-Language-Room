@@ -138,6 +138,23 @@ body {
     padding-right: 10px;
 }
 
+.assign-tasks-btn {
+    background: #99ff33;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+    text-align: center;
+}
+
+.assign-tasks-btn:hover {
+    background: #7fe626;
+}
+
 .student-card {
     background: #f9f9f9;
     border-radius: 12px;
@@ -249,6 +266,13 @@ body {
     border-bottom: orange 2px solid;
 }
 
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
 .task-name {
     font-size: 14px;
     color: #333;
@@ -259,7 +283,6 @@ body {
 .task-percent {
     font-size: 14px;
     color: #666;
-    float: right;
 }
 
 .progress-bar-orange {
