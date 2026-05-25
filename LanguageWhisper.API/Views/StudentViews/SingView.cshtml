@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Добро пожаловать</title>
-    <link rel="stylesheet" href="css/Student/Header.css">
+    <link rel="stylesheet" href="~/css/Student/Header.css">
 </head>
 <body>
 <header>
@@ -16,9 +16,11 @@
         <div class = "input">
             <input class="input-code" placeholder="#0123"/>
         </div>
-        <div class = "continue-button">
-            Продолжить
-        </div>
+        <form asp-controller="SingView" asp-action="Verify" method="post">
+            <button type="submit" class="continue-button">
+                Продолжить
+            </button>
+        </form>
     </div>
 </div>
 </body>
