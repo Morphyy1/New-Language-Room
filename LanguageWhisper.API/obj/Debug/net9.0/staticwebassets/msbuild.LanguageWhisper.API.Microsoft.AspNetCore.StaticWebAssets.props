@@ -174,8 +174,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>v6aclbz83k</Fingerprint>
-      <Integrity>ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=</Integrity>
+      <Fingerprint>0g3v5f3kfo</Fingerprint>
+      <Integrity>MBSfcvITIAci0xO8KaimP3xCNfJgMTLdRH/zpDXFR7s=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</OriginalItemSpec>

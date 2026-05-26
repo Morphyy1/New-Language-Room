@@ -1,5 +1,6 @@
 using LanguageWhisper.Application.Interfaces;
 using LanguageWhisper.Application.Services;
+using LanguageWhisper.Hubs;
 using LanguageWhisper.Infrastructure.Data;
 using LanguageWhisper.Infrastructure.Repositories;
 using LanguageWhisper.Infrastructure.Services;
@@ -30,6 +31,24 @@ builder.Services.AddScoped<IWhisperService>(sp =>
     var config = sp.GetRequiredService<IConfiguration>();
     var apiKey = config["Whisper:ApiKey"] ?? string.Empty;
     return new WhisperService(httpClient, apiKey);
+});
+
+builder.Services.AddScoped<IWhisperStreamingService>(sp =>
+{
+    var httpClient = sp.GetRequiredService<HttpClient>();
+    var config = sp.GetRequiredService<IConfiguration>();
+    var apiKey = config["Whisper:ApiKey"] ?? string.Empty;
+    var endpoint = config["Whisper:Endpoint"] ?? "https://api.openai.com/v1/audio/transcriptions";
+    var model = config["Whisper:Model"] ?? "whisper-1";
+    return new WhisperStreamingService(httpClient, apiKey, endpoint, model);
+});
+
+builder.Services.AddScoped<ITextAlignmentService, TextAlignmentService>();
+
+builder.Services.AddSignalR(options =>
+{
+    options.MaximumReceiveMessageSize = 5 * 1024 * 1024;
+    options.EnableDetailedErrors = true;
 });
 
 builder.Services.AddHttpClient();
@@ -65,6 +84,8 @@ app.UseSession();
 app.UseRouting();
 app.UseAuthentication();
 app.UseAuthorization();
+
+app.MapHub<KaraokeHub>("/karaoke");
 
 app.MapControllerRoute(
     name: "default",

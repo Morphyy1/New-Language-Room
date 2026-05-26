@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LanguageWhisper.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+96dd2c31d4527994c9ca95d4c28588cfeec1b49f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c9ad65978b46774badfc99922c0f9a70d510ef6")]
 [assembly: System.Reflection.AssemblyProductAttribute("LanguageWhisper.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LanguageWhisper.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

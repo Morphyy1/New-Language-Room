@@ -269,4 +269,4 @@ C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\edqb70g407-9snzwm0x0g.gz
 C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\o1hvazao4p-xbed6qpj07.gz
-C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\4gyrgt3lej-v6aclbz83k.gz
+C:\Users\Admin\RiderProjects\LanguageWhisper\LanguageWhisper.API\obj\Debug\net9.0\compressed\4gyrgt3lej-0g3v5f3kfo.gz

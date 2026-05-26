@@ -108,17 +108,17 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"s75tw0ro1o"},{"Name":"integrity","Value":"sha256-qI/WwpxDj\u002BcXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ="},{"Name":"label","Value":"_content/LanguageWhisper.API/img/Face.png"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"24314"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022qI/WwpxDj\u002BcXFx9iOS6ynI1Y2/IF9IlnEMfRpA02fXQ=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 09:01:50 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.0g3v5f3kfo.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"0g3v5f3kfo"},{"Name":"integrity","Value":"sha256-MBSfcvITIAci0xO8KaimP3xCNfJgMTLdRH/zpDXFR7s="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Student/script.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"12612"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022MBSfcvITIAci0xO8KaimP3xCNfJgMTLdRH/zpDXFR7s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 26 May 2026 11:29:13 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"2529"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:22:25 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Student/script.v6aclbz83k.js">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Student\script.js'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"v6aclbz83k"},{"Name":"integrity","Value":"sha256-ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A="},{"Name":"label","Value":"_content/LanguageWhisper.API/js/Student/script.js"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"2529"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022ly9M/gcd5YVZ5MhZw3/ZbVNzbTXms7CNx3U6XQ5oN0A=\u0022"},{"Name":"Last-Modified","Value":"Mon, 25 May 2026 23:22:25 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-MBSfcvITIAci0xO8KaimP3xCNfJgMTLdRH/zpDXFR7s="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"12612"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022MBSfcvITIAci0xO8KaimP3xCNfJgMTLdRH/zpDXFR7s=\u0022"},{"Name":"Last-Modified","Value":"Tue, 26 May 2026 11:29:13 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/LanguageWhisper.API/js/Teacher/script.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Teacher\script.js'))</AssetFile>
