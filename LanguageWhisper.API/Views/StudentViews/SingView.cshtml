@@ -1,0 +1,27 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Добро пожаловать</title>
+    <link rel="stylesheet" href="~/css/Student/Header.css">
+</head>
+<body>
+<header>
+    <div class = "header"></div>
+</header>
+<div class = "infrastructure">
+    <div class = "main">
+        <p class = "p-div">Введите код</p>
+        <form asp-controller="SingView" asp-action="Verify" method="post">
+            <div class = "input">
+                <input class="input-code" name="accessCode" placeholder="#0123"/>
+            </div>
+            <button type="submit" class="continue-button">
+                Продолжить
+            </button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

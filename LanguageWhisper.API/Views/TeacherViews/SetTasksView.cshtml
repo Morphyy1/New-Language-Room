@@ -1,0 +1,95 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Назначить задания</title>
+    <link href="~/css/Teacher/Header.css" rel="stylesheet"/>
+    <link href="~/css/Teacher/SetTasks.css" rel="stylesheet"/>
+</head>
+<body>
+<header>
+    <div class="header-class">
+        <button class="nav-btn back-btn" onclick="window.location.href='/Classes/Classes'">Назад</button>
+        <h1 class="page-title">Выберите задание</h1>
+        <button class="nav-btn next-btn" onclick="assignSelectedTasks()">Далее</button>
+        <button class="profile"></button>
+    </div>
+</header>
+
+<div class="student-info-bar">
+    <div class="student-details-mini">
+        <p class="student-name">Класс: @ViewBag.ClassName</p>
+        <p class="student-progress">Учеников: @ViewBag.StudentCount</p>
+    </div>
+</div>
+
+<form id="assignForm" method="post" action="/SetTasks/AssignSelectedTasks">
+    <input type="hidden" name="classId" value="@ViewBag.ClassId" />
+    <input type="hidden" name="taskIds" id="selectedTaskIds" value="" />
+    <div class="tasks-grid">
+        @{
+            var tasks = ViewBag.Tasks as List<LanguageWhisper.Application.DTOs.TaskDto>;
+            if (tasks != null && tasks.Count > 0)
+            {
+                foreach (var task in tasks)
+                {
+                    <div class="task-card" data-status="none" data-task-id="@task.Id" onclick="toggleTaskSelect(this)">
+                        <div class="task-number">@task.Id</div>
+                        <div class="task-title">@task.Title</div>
+                    </div>
+                }
+            }
+            else
+            {
+                <p style="color:#888; text-align:center; padding:40px; grid-column: 1 / -1;">Нет заданий. Сначала создайте задание.</p>
+            }
+        }
+    </div>
+</form>
+
+<div class="profile-overlay" id="profileOverlay"></div>
+
+<div class="profile-dropdown" id="profileDropdown">
+    <div class="dropdown-header">
+        <div class="avatar-circle"></div>
+        <div class="user-info">
+            <p class="user-name">@(ViewBag.TeacherName ?? "Преподаватель")</p>
+            <p class="user-role">Изменить</p>
+        </div>
+    </div>
+    <div class="dropdown-menu">
+        <button class="menu-item" onclick="window.location.href='/Classes/Classes'">Классы</button>
+        <form asp-controller="TMainView" asp-action="LogOut" method="post" style="display:contents">
+            <button type="submit" class="menu-item logout-btn-dropdown">Выйти</button>
+        </form>
+    </div>
+</div>
+
+<script>
+function toggleTaskSelect(card) {
+    var status = card.getAttribute('data-status');
+    if (status === 'none' || status === 'uncompleted') {
+        card.setAttribute('data-status', 'completed');
+    } else {
+        card.setAttribute('data-status', 'none');
+    }
+}
+
+function assignSelectedTasks() {
+    var selected = document.querySelectorAll('.task-card[data-status="completed"], .task-card[data-status="selected"]');
+    var ids = [];
+    selected.forEach(function(card) {
+        ids.push(card.getAttribute('data-task-id'));
+    });
+    if (ids.length === 0) {
+        alert('Выберите хотя бы одно задание');
+        return;
+    }
+    document.getElementById('selectedTaskIds').value = ids.join(',');
+    document.getElementById('assignForm').submit();
+}
+</script>
+
+<script src="~/js/Teacher/script.js"></script>
+</body>
+</html>

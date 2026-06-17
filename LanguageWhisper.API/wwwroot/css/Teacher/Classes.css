@@ -1,0 +1,515 @@
+﻿
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+.classes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 80px 0 0 0;
+}
+
+.class-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 200px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.class-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.class-info {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.class-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.student-count {
+    font-size: 14px;
+    color: #888;
+}
+
+.progress-bar-green {
+    height: 4px;
+    background-color: #99ff33;
+    border-radius: 2px;
+    width: 100%;
+}
+
+
+
+
+
+.class-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.class-modal-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+/* === Само модальное окно === */
+.class-modal {
+    background: white;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    animation: fadeInUp 0.3s ease-out;
+    border-top: 6px solid #99ff33; /* Зелёная полоска сверху */
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Кнопка назад */
+.back-btn-class {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    z-index: 10;
+}
+
+/* Заголовок модалки */
+.modal-class-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin: 20px 0 30px;
+}
+
+/* === Стили формы для модалки добавления класса === */
+.input-group-wrapper {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.floating-label {
+    position: absolute;
+    top: -10px;
+    left: 15px;
+    background-color: white;
+    padding: 0 8px;
+    font-size: 12px;
+    color: #666;
+    font-family: Arial, sans-serif;
+    z-index: 2;
+}
+
+.styled-input, .styled-textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.styled-textarea {
+    height: 120px;
+    resize: none;
+}
+
+.styled-input:focus, .styled-textarea:focus {
+    border-color: #888;
+}
+
+.continue-btn-modal {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.continue-btn-modal:hover {
+    background-color: #333;
+}
+
+/* Контейнер двух колонок */
+.class-modal-content {
+    display: flex;
+    gap: 30px;
+    padding: 0 30px 30px;
+}
+
+/* === Левая колонка: Список учеников === */
+.students-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 500px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.assign-tasks-btn {
+    background: #99ff33;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+    text-align: center;
+}
+
+.assign-tasks-btn:hover {
+    background: #7fe626;
+}
+
+.student-card {
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    border-left: 4px solid transparent;
+}
+
+.student-card:hover {
+    background: #f0f0f0;
+    border-left: 4px solid orange;
+}
+
+.student-card.active {
+    background: #fff;
+    border-left: 4px solid #99ff33;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 5px;
+}
+
+.student-progress-text {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+.student-id {
+    font-size: 14px;
+    color: #999;
+    font-weight: 500;
+}
+
+.progress-bar-green {
+    height: 4px;
+    background-color: #99ff33;
+    border-radius: 2px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* === Правая колонка: Детали ученика === */
+.student-details {
+    flex: 1;
+    background: #fafafa;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid black;
+    max-height: 500px;       /* <-- Добавлено */
+    overflow-y: auto;
+}
+
+.details-header {
+    margin-bottom: 20px;
+}
+
+.details-student-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 5px;
+}
+
+.details-progress-text {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+.tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.task-item {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid black;
+    transition: all 0.3s ease;
+    min-height: 35px;
+}
+
+.task-item:hover {
+    border: 1px solid gray;
+}
+
+.completed {
+    border-bottom: #99ff33 2px solid;
+}
+
+.uncompleted {
+    border-bottom: orange 2px solid;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.task-name {
+    font-size: 14px;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.task-percent {
+    font-size: 14px;
+    color: #666;
+}
+
+.progress-bar-orange {
+    height: 4px;
+    background-color: #ff9933;
+    border-radius: 2px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* Скрытый блок деталей */
+.task-details-hidden {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+    background-color: #f9f9f9;
+    border-radius: 0 0 10px 10px;
+    margin-top: -1px; /* Чтобы соединить с верхней частью */
+}
+
+/* Когда задание активно (раскрыто) */
+.task-item.active .task-details-hidden {
+    max-height: 300px; /* Достаточно большое значение */
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.mini-label {
+    font-size: 11px;
+    color: #888;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.task-text-content {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin: 0;
+}
+
+.audio-player-block {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.audio-file {
+    font-size: 12px;
+    color: #666;
+    min-width: 80px;
+}
+
+.play-btn-small {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+}
+
+.profile-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Полупрозрачный чёрный */
+    z-index: 1000;
+    display: none;
+}
+
+.profile-overlay.active {
+    display: block;
+}
+
+/* === Dropdown профиля === */
+.profile-dropdown {
+    position: fixed;
+    top: 75px; /* чуть ниже header */
+    right: 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    width: 280px;
+    z-index: 1001; /* выше overlay */
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    animation: fadeInDown 0.3s ease-out;
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.profile-dropdown.active {
+    display: flex;
+}
+
+/* Остальные стили остаются без изменений */
+.dropdown-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    background-color: #fafafa;
+}
+
+.avatar-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    margin-right: 12px;
+    background-color: #f0f0f0;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.user-role {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+.dropdown-menu {
+    padding: 10px 0;
+}
+
+.menu-item {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.menu-item:hover {
+    background-color: #f5f5f5;
+}
+
+.logout-btn-dropdown {
+    color: red;
+    font-weight: 500;
+}
+
+.logout-btn-dropdown:hover {
+    background-color: #fff0f0;
+}
